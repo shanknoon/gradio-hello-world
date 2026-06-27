@@ -1,0 +1,23 @@
+{
+  "version": "v1",
+  "host": "https://dbc-b77a05ea-0afc.cloud.databricks.com",
+  "remote_path": "/Workspace/Users/shanknoon@gmail.com/databricks_apps/gradio-hello-world_2026_06_27-16_59/gradio-hello-world-app",
+  "last_modified_times": {
+    "app.py": "2026-06-27T23:05:27.2783876+05:30",
+    "app.yaml": "2026-06-27T22:35:55.6413951+05:30",
+    "manifest.yaml": "2026-06-27T22:35:56.3124984+05:30",
+    "requirements.txt": "2026-06-27T22:35:57.0453232+05:30"
+  },
+  "local_to_remote_names": {
+    "app.py": "app.py",
+    "app.yaml": "app.yaml",
+    "manifest.yaml": "manifest.yaml",
+    "requirements.txt": "requirements.txt"
+  },
+  "remote_to_local_names": {
+    "app.py": "app.py",
+    "app.yaml": "app.yaml",
+    "manifest.yaml": "manifest.yaml",
+    "requirements.txt": "requirements.txt"
+  }
+}
